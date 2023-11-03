@@ -4,9 +4,9 @@ Welcome to the "A Language Of Polynomials" wiki!
 
 This wiki is intended to elaborate and provide insight into the article, "A Language of Polynomials".
 
-A good proof should cover three points:\
-1. It should cover as many fields of mathematics as possible.\
-2. It should extend and build upon the foundations.\
+A good proof should cover three points:
+1. It should cover as many fields of mathematics as possible.
+2. It should extend and build upon the foundations.
 3. Lastly, and most importantly, it should excite our intuition.
 
 ## 1. Foundations
