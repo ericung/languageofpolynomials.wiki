@@ -11,29 +11,39 @@ A good proof should cover three points:
 
 ## 1. Foundations
 
-I started out with an axiom less proof because I want the reader to keep in mind that there are other ways to represent polynomials. Most higher mathematics textbooks and papers start off with definitions which don't provide insight on why that would be. This would otherwise be known as first order logic. I kept the definition of y general because I wanted the reader to know that it could be anything, not just an integer or a real number. 
-
-Also, I realized that if I kept it in first order logic, which is in the language of predicate calculus seen in traditional mathematics, I would hit a point where I could not get past Godel's Theorem. Hence, why I drew up this type of proof and I think it should make a lot more sense intuitively and logically to the reader.
+I started out with an axiom less proof because I want the reader to keep in mind that there are other ways to represent polynomials. Most higher mathematics textbooks and papers start off with definitions which don't provide insight on what they actually want to accomplish. This type of writing style is known as first order logic. Additionally, I kept the definition of y general because I wanted the reader to know that it could be anything, not just an integer or a real number. I realized that if I kept it in first order logic, which is in the language of predicate calculus seen in traditional mathematics, I would hit a point where I could not get past Godel's Theorem intuitively so that I could get past the next part of the construction. Hence, why I drew up this type of proof and I think it should make a lot more sense intuitively and logically to the reader.
 
 ## 2. Monomial of One Degree
 
 ## 3. Addition
 
+This addition is can simply be a simple addition or another special kind of addition, such as the cross product. It is not the same operation as a multiplication.
+
 ## 4. Product
 
 ## 5. Problem with Matrices
+
+Although this is not necessary for the proof, this will be a useful problem to imagine solving in the following article, [Applications For Monomial Deciders](https://github.com/ericung/ApplicationsForMonomialDeciders).
 
 ## 6. Multivariable Polynomials
 
 ## 7. Generalized Monomial Deciders
 
+From algorithm analysis, this is like big(O) notation. It might not necessarily be big(O) notation all the time.
+
 ## 8. Concentric Monomial Deciders
 
 ## 9. Constants
 
+There are more possible representations than this but it can be seen as a simple regular expression.
+
 ## 10. Division
 
+Division is a building block to show the next part of a really important problem.
+ 
 ## 11. Multiple Divisions
+
+Division gives us the ability to see that topology plays a very important role in showing that the one way function exists. It allows us to see the permutations of a monomial decider.
 
 ## 12. Equivalence
 
@@ -41,8 +51,20 @@ Also, I realized that if I kept it in first order logic, which is in the languag
 
 ## 14. Corollary of Reversing
 
+This corollary is supposed to show the reader that this language is based off of current computational complexity theory by showing us that there is a string consisting of the integers 0 and 1.
+
 ## 15. Godel's Theorem
+
+This is the part of the language I made up that needs to be true because it shows us that we are mapping infinity to infinity which is the fundamental reason why someone might believe that the one way function doesn't exist.
 
 ## 16. Constructing The One Way Function
 
+The exact definition of a one way function is that it satisfies the following definition:
+
+Pr{F(x)} <= n^k such that F(x) is a function (typically called a Turing Machine), Pr{F(x)} is the probability of F(x), n is length of the tape and k is some integer.
+
+The one way function I constructed is ideal because the left and right side of the equation are equal to each other.
+  
 ## 17. Infiniteness
+
+A good proof should extend current knowledge of mathematics, so I what I constructed showed that if we want to map infinity to infinity, we need to have a discrete representation in between them.
