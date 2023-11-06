@@ -11,6 +11,10 @@ A good proof should cover three points:
 
 ## 1. Foundations
 
+I started out with an axiom less proof because I want to the reader to keep in mind that there are other ways to represent polynomials. Most higher mathematics textbooks and papers start off with definitions which don't provide insight on why that would be. This would otherwise be known as first order logic. I kept the definition of y general because I wanted the reader to know that it could be anything, not just an integer or a real number. 
+
+Also, I realized that if I kept it in first order logic, which is in the language of predicate calculus seen in traditional mathematics, I would hit a point where I could not get past Godel's Theorem. Hence, why I drew up this type of proof and I think it should make a lot more sense intuitively and logically to the reader.
+
 ## 2. Monomial of One Degree
 
 ## 3. Addition
