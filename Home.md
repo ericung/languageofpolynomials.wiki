@@ -23,7 +23,7 @@ This addition is can simply be a simple addition or another special kind of addi
 
 ## 5. Problem with Matrices
 
-Although this is not necessary for the proof, this will be a useful problem to imagine solving in the following article, [Applications For Monomial Deciders](https://github.com/ericung/ApplicationsForMonomialDeciders).
+Although this is not necessary for the proof, this will be a useful problem to imagine solving in the following article, [Applications For Monomial Deciders](https://github.com/ericung/ApplicationsForMonomialDeciders). I have shown above that there are operations for addition and product.
 
 ## 6. Multivariable Polynomials
 
