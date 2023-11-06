@@ -55,7 +55,7 @@ This corollary is supposed to show the reader that this language is based off of
 
 ## 15. Godel's Theorem
 
-This is the part of the language I made up that needs to be true because it shows us that we are mapping infinity to infinity which is the fundamental reason why someone might believe that the one way function doesn't exist.
+This is the part of the language I made up that needs to be true because it shows us that we are mapping infinity to infinity which is the fundamental reason why someone might believe that the one way function doesn't exist. In the simplest manner possible, given an equation, it can have many layers of representation.
 
 ## 16. Constructing The One Way Function
 
