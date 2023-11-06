@@ -61,7 +61,7 @@ This is the part of the language I made up that needs to be true because it show
 
 The exact definition of a one way function is that it satisfies the following definition:
 
-Pr{F(x)} <= n^k such that F(x) is a function (typically called a Turing Machine), Pr{F(x)} is the probability of F(x), n is length of the tape and k is some integer.
+Pr{F(x)} <= n^-k such that F(x) is a function (typically called a Turing Machine), Pr{F(x)} is the probability of F(x), n is length of the tape and k is some integer.
 
 The one way function I constructed is ideal because the left and right side of the equation are equal to each other.
   
