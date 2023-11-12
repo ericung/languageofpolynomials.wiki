@@ -1,37 +1,73 @@
-Welcome to the "A Language of Polynomials" wiki!
+# A Language Of Polynomials
 
-[A Language of Polynomials](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#a-language-of-polynomials)
+Welcome to the "A Language Of Polynomials" wiki!
 
-[1. Foundations](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#1-foundations)
+This wiki is intended to elaborate and provide insight into the article, "A Language of Polynomials".
 
-[2. Monomial of One Degree](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#2-monomial-of-one-degree)
+A good proof should cover three points:
+1. It should cover as many fields of mathematics as possible.
+2. It should extend and build upon the foundations.
+3. Lastly, and most importantly, it should excite our intuition.
 
-[3. Addition](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#3-addition)
 
-[4. Product](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#4-product)
+## 1. Foundations
 
-[5. Problem with Matrices](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#5-problem-with-matrices)
+I started out with an axiom less proof because I want the reader to keep in mind that there are other ways to represent polynomials. Most higher mathematics textbooks and papers start off with definitions which don't provide insight on what they actually want to accomplish. This type of writing style is known as first order logic. Additionally, I kept the definition of y general because I wanted the reader to know that it could be anything, not just an integer or a real number. I realized that if I kept it in first order logic, which is in the language of predicate calculus seen in traditional mathematics, I would hit a point where I could not get past Godel's Theorem intuitively so that I could get past the construction. Hence, why I drew up this type of proof and I think it should make a lot more sense intuitively and logically to the reader.
 
-[6. Multivariable Polynomials](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#6-multivariable-polynomials)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/2.-Foundations)
 
-[7. Generalized Monomial Deciders](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#7-generalized-monomial-deciders)
+## 2. Monomial of One Degree
 
-[8. Concentric Monomial Deciders](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#8-concentric-monomial-deciders)
+## 3. Addition
 
-[9. Constants](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#9-constants)
+This addition is can simply be a simple addition or another special kind of addition, such as the cross product. It is not the same operation as a multiplication.
 
-[10. Division](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#10-division)
+## 4. Product
 
-[11. Multiple Divisions](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#11-multiple-divisions)
+## 5. Problem with Matrices
 
-[12. Equivalence](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#12-equivalence)
+Although this is not necessary for the proof, this will be a useful problem to imagine solving in the following article, [Applications For Monomial Deciders](https://github.com/ericung/ApplicationsForMonomialDeciders). I have shown above that there are operations for addition and product.
 
-[13. Reversing](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#13-reversing)
+## 6. Multivariable Polynomials
 
-[14. Corollary of Reversing](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#14-corollary-of-reversing)
+## 7. Generalized Monomial Deciders
 
-[15. Godels Theorem](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#15-godels-theorem)
+From algorithm analysis, this is like big(O) notation. It might not necessarily be big(O) notation all the time.
 
-[16. Constructing The One Way Function](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#16-constructing-the-one-way-function)
+## 8. Concentric Monomial Deciders
 
-[17. Infiniteness](https://github.com/ericung/languageofpolynomials/wiki/1.-A-Language-of-Polynomials#17-infiniteness)
+## 9. Constants
+
+There are more possible representations than this but it can be seen as a simple regular expression.
+
+## 10. Division
+
+Division is a building block to show the next part of a really important problem.
+ 
+## 11. Multiple Divisions
+
+Division gives us the ability to see that topology plays a very important role in showing that the one way function exists. It allows us to see the permutations of a monomial decider.
+
+## 12. Equivalence
+
+## 13. Reversing
+
+## 14. Corollary of Reversing
+
+This corollary is supposed to show the reader that this language is based off of current computational complexity theory by showing us that there is a string consisting of the integers 0 and 1.
+
+## 15. Godel's Theorem
+
+This is the part of the language I made up that needs to be true because it shows us that we are mapping infinity to infinity which is the fundamental reason why someone might believe that the one way function doesn't exist. In the simplest manner possible, given an equation, it can have many layers of representation.
+
+## 16. Constructing The One Way Function
+
+The exact definition of a one way function is that it satisfies the following definition:
+
+Pr{F(x)} <= n^-k such that F(x) is a function (typically called a Turing Machine), Pr{F(x)} is the probability of F(x), n is length of the tape and k is some integer.
+
+The one way function I constructed is ideal because the left and right side of the equation are equal to each other.
+  
+## 17. Infiniteness
+
+A good proof should extend current knowledge of mathematics, so I what I constructed showed that if we want to map infinity to infinity, we need to have a discrete representation in between them.
