@@ -18,13 +18,13 @@ I started out with an axiom less proof because I want the reader to keep in mind
 
 ## 2. Monomial of One Degree
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki#2-monomial-of-one-degree)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/02.-Monomial-of-One-Degree)
 
 ## 3. Addition
 
 This addition is can simply be a simple addition or another special kind of addition, such as the cross product. It is not the same operation as a multiplication.
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki#3-addition)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/03.-Addition)
 
 ## 4. Product
 
