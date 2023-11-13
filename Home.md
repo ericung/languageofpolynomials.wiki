@@ -36,9 +36,9 @@ A good proof should cover three points:
 
 ## 5. Problem with Matrices
 
-Although this is not necessary for the proof, this will be a useful problem to imagine solving in the following article, [Applications For Monomial Deciders](https://github.com/ericung/ApplicationsForMonomialDeciders). I have shown above that there are operations for addition and product.
+[Problem with Matrices](https://github.com/ericung/languageofpolynomials/wiki/05.-Problem-with-Matrices#problem-with-matrices)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/05.-Problem-with-Matrices)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/05.-Problem-with-Matrices#exercises)
 
 ## 6. Multivariable Polynomials
 
