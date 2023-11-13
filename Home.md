@@ -36,74 +36,78 @@ A good proof should cover three points:
 
 ## 5. Problem with Matrices
 
-Although this is not necessary for the proof, this will be a useful problem to imagine solving in the following article, [Applications For Monomial Deciders](https://github.com/ericung/ApplicationsForMonomialDeciders). I have shown above that there are operations for addition and product.
+[Problem with Matrices](https://github.com/ericung/languageofpolynomials/wiki/05.-Problem-with-Matrices#problem-with-matrices)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/05.-Problem-with-Matrices)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/05.-Problem-with-Matrices#exercises)
 
 ## 6. Multivariable Polynomials
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/06.-Multivariable-Polynomials)
+[Multivariable Polynomials](https://github.com/ericung/languageofpolynomials/wiki/06.-Multivariable-Polynomials#multivariable-polynomials)
+
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/06.-Multivariable-Polynomials#exercises)
 
 ## 7. Generalized Monomial Deciders
 
-From algorithm analysis, this is like big(O) notation. It might not necessarily be big(O) notation all the time.
+[Generalized Monomial Deciders](https://github.com/ericung/languageofpolynomials/wiki/07.-Generalized-Monomial-Deciders#generalized-monomial-deciders)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/07.-Generalized-Monomial-Deciders)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/07.-Generalized-Monomial-Deciders#exercises)
 
 ## 8. Concentric Monomial Deciders
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/08.-Concentric-Monomial-Deciders)
+[Concentric Monomial Deciders](https://github.com/ericung/languageofpolynomials/wiki/09.-Constants#constants)
+
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/09.-Constants#exercises)
 
 ## 9. Constants
 
-There are more possible representations than this but it can be seen as a simple regular expression.
+[Constants](https://github.com/ericung/languageofpolynomials/wiki/09.-Constants#constants)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/09.-Constants)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/09.-Constants#exercises)
 
 ## 10. Division
 
-Division is a building block to show the next part of a really important problem.
+[Division](https://github.com/ericung/languageofpolynomials/wiki/10.-Division#division)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/10.-Division)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/10.-Division#exercises)
 
 ## 11. Multiple Divisions
 
-Division gives us the ability to see that topology plays a very important role in showing that the one way function exists. It allows us to see the permutations of a monomial decider.
+[Multiple Divisions](https://github.com/ericung/languageofpolynomials/wiki/11.-Multiple-Divisions#multiple-divisions)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/11.-Multiple-Divisions)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/11.-Multiple-Divisions#exercises)
 
 ## 12. Equivalence
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/12.-Equivalence)
+[Equivalence](https://github.com/ericung/languageofpolynomials/wiki/12.-Equivalence#equivalence)
+
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/12.-Equivalence#exercises)
 
 ## 13. Reversing
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/13.-Reversing)
+[Reversing](https://github.com/ericung/languageofpolynomials/wiki/13.-Reversing#reversing)
+
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/13.-Reversing#exercises)
 
 ## 14. Corollary of Reversing
 
-This corollary is supposed to show the reader that this language is based off of current computational complexity theory by showing us that there is a string consisting of the integers 0 and 1.
+[Corollary of Reversing](https://github.com/ericung/languageofpolynomials/wiki/14.-Corollary-of-Reversing#corollary-of-reversing)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/14.-Corollary-of-Reversing)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/14.-Corollary-of-Reversing#exercises)
 
 ## 15. Godel's Theorem
 
-This is the part of the language I made up that needs to be true because it shows us that we are mapping infinity to infinity which is the fundamental reason why someone might believe that the one way function doesn't exist. In the simplest manner possible, given an equation, it can have many layers of representation.
+[Godel's Theorem](https://github.com/ericung/languageofpolynomials/wiki/15.-Godel's-Theorem#godels-theorem)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/15.-Godel's-Theorem)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/15.-Godel's-Theorem#exercises)
 
 ## 16. Constructing The One Way Function
 
-The exact definition of a one way function is that it satisfies the following definition:
+[Constructing the One Way Function](https://github.com/ericung/languageofpolynomials/wiki/16.-Constructing-The-One-Way-Function#constructing-the-one-way-function)
 
-Pr{F(x)} <= n^-k such that F(x) is a function (typically called a Turing Machine), Pr{F(x)} is the probability of F(x), n is length of the tape and k is some integer.
-
-The one way function I constructed is ideal because the left and right side of the equation are equal to each other.
-
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/16.-Constructing-The-One-Way-Function)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/16.-Constructing-The-One-Way-Function#exercises)
 
 ## 17. Infiniteness
 
-A good proof should extend current knowledge of mathematics, so I what I constructed showed that if we want to map infinity to infinity, we need to have a discrete representation in between them.
+[Infinite](https://github.com/ericung/languageofpolynomials/wiki/17.-Infiniteness#infiniteness)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/17.-Infiniteness)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/17.-Infiniteness#exercises)
