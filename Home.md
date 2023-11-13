@@ -42,7 +42,9 @@ A good proof should cover three points:
 
 ## 6. Multivariable Polynomials
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/06.-Multivariable-Polynomials)
+[Multivariable Polynomials](https://github.com/ericung/languageofpolynomials/wiki/06.-Multivariable-Polynomials#multivariable-polynomials)
+
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/06.-Multivariable-Polynomials#exercises)
 
 ## 7. Generalized Monomial Deciders
 
