@@ -48,39 +48,45 @@ A good proof should cover three points:
 
 ## 7. Generalized Monomial Deciders
 
-From algorithm analysis, this is like big(O) notation. It might not necessarily be big(O) notation all the time.
+[Generalized Monomial Deciders](https://github.com/ericung/languageofpolynomials/wiki/07.-Generalized-Monomial-Deciders#generalized-monomial-deciders)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/07.-Generalized-Monomial-Deciders)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/07.-Generalized-Monomial-Deciders#exercises)
 
 ## 8. Concentric Monomial Deciders
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/08.-Concentric-Monomial-Deciders)
+[Concentric Monomial Deciders](https://github.com/ericung/languageofpolynomials/wiki/09.-Constants#constants)
+
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/09.-Constants#exercises)
 
 ## 9. Constants
 
-There are more possible representations than this but it can be seen as a simple regular expression.
+[Constants](https://github.com/ericung/languageofpolynomials/wiki/09.-Constants#constants)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/09.-Constants)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/09.-Constants#exercises)
 
 ## 10. Division
 
-Division is a building block to show the next part of a really important problem.
+[Division](https://github.com/ericung/languageofpolynomials/wiki/10.-Division#division)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/10.-Division)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/10.-Division#exercises)
 
 ## 11. Multiple Divisions
 
-Division gives us the ability to see that topology plays a very important role in showing that the one way function exists. It allows us to see the permutations of a monomial decider.
+[Multiple Divisions](https://github.com/ericung/languageofpolynomials/wiki/11.-Multiple-Divisions#multiple-divisions)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/11.-Multiple-Divisions)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/11.-Multiple-Divisions#exercises)
 
 ## 12. Equivalence
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/12.-Equivalence)
+[Equivalence](https://github.com/ericung/languageofpolynomials/wiki/12.-Equivalence#equivalence)
+
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/12.-Equivalence#exercises)
 
 ## 13. Reversing
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/13.-Reversing)
+[Reversing](https://github.com/ericung/languageofpolynomials/wiki/13.-Reversing#reversing)
+
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/13.-Reversing#exercises)
 
 ## 14. Corollary of Reversing
 
