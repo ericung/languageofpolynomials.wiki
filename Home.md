@@ -26,9 +26,11 @@ A good proof should cover three points:
 
 [Addition](https://github.com/ericung/languageofpolynomials/wiki/03.-Addition#addition)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/03.-Addition#exercises)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/04.-Product#exercises)
 
 ## 4. Product
+
+[Product](https://github.com/ericung/languageofpolynomials/wiki/04.-Product#product)
 
 [Exercises](https://github.com/ericung/languageofpolynomials/wiki/04.-Product)
 
