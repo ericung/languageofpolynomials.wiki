@@ -90,28 +90,24 @@ A good proof should cover three points:
 
 ## 14. Corollary of Reversing
 
-This corollary is supposed to show the reader that this language is based off of current computational complexity theory by showing us that there is a string consisting of the integers 0 and 1.
+[Corollary of Reversing](https://github.com/ericung/languageofpolynomials/wiki/14.-Corollary-of-Reversing#corollary-of-reversing)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/14.-Corollary-of-Reversing)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/14.-Corollary-of-Reversing#exercises)
 
 ## 15. Godel's Theorem
 
-This is the part of the language I made up that needs to be true because it shows us that we are mapping infinity to infinity which is the fundamental reason why someone might believe that the one way function doesn't exist. In the simplest manner possible, given an equation, it can have many layers of representation.
+[Godel's Theorem](https://github.com/ericung/languageofpolynomials/wiki/15.-Godel's-Theorem#godels-theorem)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/15.-Godel's-Theorem)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/15.-Godel's-Theorem#exercises)
 
 ## 16. Constructing The One Way Function
 
-The exact definition of a one way function is that it satisfies the following definition:
+[Constructing the One Way Function](https://github.com/ericung/languageofpolynomials/wiki/16.-Constructing-The-One-Way-Function#constructing-the-one-way-function)
 
-Pr{F(x)} <= n^-k such that F(x) is a function (typically called a Turing Machine), Pr{F(x)} is the probability of F(x), n is length of the tape and k is some integer.
-
-The one way function I constructed is ideal because the left and right side of the equation are equal to each other.
-
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/16.-Constructing-The-One-Way-Function)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/16.-Constructing-The-One-Way-Function#exercises)
 
 ## 17. Infiniteness
 
-A good proof should extend current knowledge of mathematics, so I what I constructed showed that if we want to map infinity to infinity, we need to have a discrete representation in between them.
+[Infinite](https://github.com/ericung/languageofpolynomials/wiki/17.-Infiniteness#infiniteness)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/17.-Infiniteness)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/17.-Infiniteness#exercises)
