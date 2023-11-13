@@ -12,19 +12,21 @@ A good proof should cover three points:
 
 ## 1. Foundations
 
-I started out with an axiom less proof because I want the reader to keep in mind that there are other ways to represent polynomials. Most higher mathematics textbooks and papers start off with definitions which don't provide insight on what they actually want to accomplish. This type of writing style is known as first order logic. Additionally, I kept the definition of y general because I wanted the reader to know that it could be anything, not just an integer or a real number. I realized that if I kept it in first order logic, which is in the language of predicate calculus seen in traditional mathematics, I would hit a point where I could not get past Godel's Theorem intuitively so that I could get past the construction. Hence, why I drew up this type of proof and I think it should make a lot more sense intuitively and logically to the reader.
+[Foundations](https://github.com/ericung/languageofpolynomials/wiki/01.-Foundations#foundations)
 
 [Exercises](https://github.com/ericung/languageofpolynomials/wiki/01.-Foundations)
 
 ## 2. Monomial of One Degree
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/02.-Monomial-of-One-Degree)
+[Monomial Of One Degree](https://github.com/ericung/languageofpolynomials/wiki/02.-Monomial-of-One-Degree#monomial-of-one-degree)
+
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/02.-Monomial-of-One-Degree#exercises)
 
 ## 3. Addition
 
-This addition is can simply be a simple addition or another special kind of addition, such as the cross product. It is not the same operation as a multiplication.
+[Addition](https://github.com/ericung/languageofpolynomials/wiki/03.-Addition#addition)
 
-[Exercises](https://github.com/ericung/languageofpolynomials/wiki/03.-Addition)
+[Exercises](https://github.com/ericung/languageofpolynomials/wiki/03.-Addition#exercises)
 
 ## 4. Product
 
