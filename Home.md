@@ -111,3 +111,7 @@ A good proof should cover three points:
 [Infinite](https://github.com/ericung/languageofpolynomials/wiki/17.-Infiniteness#infiniteness)
 
 [Exercises](https://github.com/ericung/languageofpolynomials/wiki/17.-Infiniteness#exercises)
+
+## 18. References
+
+[References](https://github.com/ericung/languageofpolynomials/wiki/18.-References)
